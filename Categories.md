@@ -1,0 +1,19 @@
+* About
+* Blog
+* Call to action
+* Clients
+* Contact
+* Faq
+* Features
+* Footer
+* Header
+* Hero
+* Portfolio
+* Pricing
+* Products
+* Services
+* Slider
+* Stats
+* Subscribe
+* Team 
+* Testimonials
